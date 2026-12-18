@@ -1,0 +1,34 @@
+# EDT / Eclipse Workspace
+.metadata/
+.recommenders/
+
+# Временные файлы
+*.tmp
+*.bak
+*.log
+~$*
+
+# Резервные копии 1С
+*.dt
+*.cf
+*.cfu
+*.cfe
+*.1CD
+
+# Каталоги резервных копий
+backups/
+temp/
+
+# IDE
+.idea/
+.vscode/
+
+# Операционная система
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Секреты и локальные настройки
+.env
+.env.local
+secrets/
