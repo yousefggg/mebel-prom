@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a99c89f-6ee9-4f6e-a617-7555abe69e48">
+  <producedTypes>
+    <refType typeId="40a5ea41-d757-4184-9f40-67836e2129a9" valueTypeId="4a1662df-edf5-4f35-bf40-90778d91bb5a"/>
+    <listType typeId="a40b6cfd-1f29-4bf8-981b-21da77500ee8" valueTypeId="fd45366a-820c-4098-a60b-3df3a0057dc3"/>
+    <managerType typeId="44a71d8f-e9c0-46cb-9ece-479b8135a7ed" valueTypeId="82d8be29-cb85-4a67-beba-54c704f14319"/>
+  </producedTypes>
+  <name>ВидыЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды заказов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d6288a85-6a19-4cb1-8d09-d21bba44ff92">
+    <name>Серийный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Серийный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="73667b6a-144b-4a88-bfc0-cf8c1baebd0b">
+    <name>Индивидуальный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Индивидуальный</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

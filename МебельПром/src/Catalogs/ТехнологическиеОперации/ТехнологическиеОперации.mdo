@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2d7d4068-94c4-45f9-a778-fc4cf9c5249a">
+  <producedTypes>
+    <objectType typeId="f7f61679-84d0-4d3a-bbef-3ebaf3e8e02c" valueTypeId="7ae02e10-5027-4441-8cbc-a6d2838b783f"/>
+    <refType typeId="d8e496cc-aa70-46bf-bace-aa205d46dba8" valueTypeId="81bc44dc-3827-4b30-96c7-7872f100d7a3"/>
+    <selectionType typeId="ecdd2737-9f6a-4947-857a-4a9f50299c38" valueTypeId="e2a1b723-0b1d-4753-98ed-846b157052c7"/>
+    <listType typeId="460a3177-f9d2-4e50-9cb9-367fa60522a7" valueTypeId="06765e65-a14e-45c7-b3a1-f2310dbc1bf0"/>
+    <managerType typeId="69857b72-2b80-44ea-ab20-5e20fb901264" valueTypeId="20db03f7-72fc-40a7-a65f-abfcd4b41d5e"/>
+  </producedTypes>
+  <name>ТехнологическиеОперации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Технологические операции</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТехнологическиеОперации.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ТехнологическиеОперации.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="2c8b8be5-00a6-4668-b90e-4d893f4f61a8">
+    <name>НормаМинут</name>
+    <synonym>
+      <key>ru</key>
+      <value>Норма минут</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

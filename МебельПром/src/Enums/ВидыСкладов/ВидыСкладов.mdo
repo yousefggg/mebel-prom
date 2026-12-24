@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b200a75f-3324-4ef4-8dcf-11e742d75da5">
+  <producedTypes>
+    <refType typeId="d05a32f1-8d1a-42c5-9257-1a73c3f14d1d" valueTypeId="6251b8d2-8d4a-419b-badf-bd1e779a9712"/>
+    <listType typeId="aab6bbad-793c-49f7-856f-38c390304375" valueTypeId="fa9270d9-bbbe-4210-82ce-ab48b2c34c5f"/>
+    <managerType typeId="e8c7e54b-a889-436f-9286-229cd0158905" valueTypeId="e35efac0-ffdd-4355-b6fb-20f3a345a2c5"/>
+  </producedTypes>
+  <name>ВидыСкладов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды складов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d9dae8ab-e85c-4f51-ba99-24da844021c1">
+    <name>Материалы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материалы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7ef8153f-369b-416b-b363-4d530565325e">
+    <name>НЗП</name>
+    <synonym>
+      <key>ru</key>
+      <value>НЗП</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c52d84c9-7c58-4dd5-aea9-0af30bd0fbbf">
+    <name>ГотоваяПродукция</name>
+    <synonym>
+      <key>ru</key>
+      <value>Готовая продукция</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

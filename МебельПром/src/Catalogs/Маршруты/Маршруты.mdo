@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc78b160-5146-4c2c-b9e8-9ec2182e0e02">
+  <producedTypes>
+    <objectType typeId="83bb26fa-6c5e-4114-a8f1-e4ac29ff055f" valueTypeId="c9091416-83a6-42c0-bc2a-ea4bc8c360cb"/>
+    <refType typeId="96cbbe24-c6dc-424d-bc7d-aa0dae973dac" valueTypeId="294bc4dd-6c52-4272-9c3c-f95e82ce4fa9"/>
+    <selectionType typeId="d6720ed7-1477-4b43-9786-cc32b5240e0e" valueTypeId="1131c59f-285a-4bbd-ba35-a1ddf98e68bc"/>
+    <listType typeId="1101bfa3-22aa-442e-bae2-2e92411e1033" valueTypeId="1e8209a0-1b39-466d-afe7-9b0a433e72f9"/>
+    <managerType typeId="0f7f2e1b-9b61-45fc-beb7-45477d9d4b72" valueTypeId="486a627a-288c-44a2-91bd-81c67103343f"/>
+  </producedTypes>
+  <name>Маршруты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Маршруты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Маршруты.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Маршруты.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Маршруты.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="409ed834-df16-4385-a379-32e05f66e021">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="015e6d4c-ecc5-48fa-88be-e38f9de5f557">
+    <name>Характеристика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Характеристики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>Catalog.Маршруты.Attribute.Номенклатура</field>
+    </choiceParameterLinks>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="00bc4f71-2f0f-42ea-8eff-1fac765e42da">
+    <producedTypes>
+      <objectType typeId="ec611ec2-e68a-4ac0-8f2f-9060f5598f50" valueTypeId="348532c7-0dc2-4c9a-befc-46be062dcd26"/>
+      <rowType typeId="24b5dbce-98ea-4bd7-9e6f-82ea7f1449b8" valueTypeId="67cda120-d91f-4f55-bebd-d5e1d3a3f0a5"/>
+    </producedTypes>
+    <name>Шаги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаги</value>
+    </synonym>
+    <attributes uuid="9733bb08-b097-4e2d-9b54-2799a1738b24">
+      <name>Операция</name>
+      <synonym>
+        <key>ru</key>
+        <value>Операция</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ТехнологическиеОперации</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="d9a172f0-1c85-4dc7-b9c6-73f333251482">
+      <name>МинутНаЕдиницу</name>
+      <synonym>
+        <key>ru</key>
+        <value>Минут на единицу</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+  <forms uuid="d654b878-c6af-4cf4-a482-78b9022d49e2">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

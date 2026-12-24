@@ -35,4 +35,30 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.Продажи</subsystems>
+  <subsystems>Subsystem.НСИ</subsystems>
+  <subsystems>Subsystem.Технология</subsystems>
+  <subsystems>Subsystem.Снабжение</subsystems>
+  <subsystems>Subsystem.Склад</subsystems>
+  <subsystems>Subsystem.Производство</subsystems>
+  <subsystems>Subsystem.Качество</subsystems>
+  <subsystems>Subsystem.Финансы</subsystems>
+  <subsystems>Subsystem.Аналитика</subsystems>
+  <subsystems>Subsystem.Администрирование</subsystems>
+  <commonModules>CommonModule.УведомленияПользователя</commonModules>
+  <catalogs>Catalog.ЕдиницыИзмерения</catalogs>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.Подразделения</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.Склады</catalogs>
+  <catalogs>Catalog.МестаХранения</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Характеристики</catalogs>
+  <catalogs>Catalog.ТехнологическиеОперации</catalogs>
+  <catalogs>Catalog.Маршруты</catalogs>
+  <catalogs>Catalog.Спецификации</catalogs>
+  <enums>Enum.ВидыСкладов</enums>
+  <enums>Enum.ВидыНоменклатуры</enums>
+  <enums>Enum.ВидыЗаказов</enums>
+  <enums>Enum.СостоянияЗапаса</enums>
 </mdclass:Configuration>

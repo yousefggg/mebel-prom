@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="57e75d4b-9d97-4192-b5ae-9677b7d3f736">
+  <producedTypes>
+    <objectType typeId="9f1b8877-bfb1-449f-bb93-12b923f25b89" valueTypeId="a444c99d-98c2-49b9-9896-ceffe90fa7ef"/>
+    <refType typeId="c5e9b122-594b-4a7e-be42-feeb338d268f" valueTypeId="1cf8d687-e7f9-4d7c-b4ff-f92e0afe4d96"/>
+    <selectionType typeId="ff0c18e6-3c75-493a-86dd-367bb78bd183" valueTypeId="f23f90e2-15d4-471c-b545-0b258e614567"/>
+    <listType typeId="a6e404ac-38a4-4cae-b088-b3dff283b538" valueTypeId="4265c6ef-0f11-4041-8ac3-91184b109bf3"/>
+    <managerType typeId="a7d2a865-cafc-40e3-9d24-4483ef6d9494" valueTypeId="ed2da87f-f1f0-4479-a313-c450037aa622"/>
+  </producedTypes>
+  <name>Подразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подразделения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Подразделения.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Подразделения.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="ef798ecc-c86f-45fb-b3a1-7f18da0bd92d">
+    <name>ПроизводственныйУчасток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Производственный участок</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

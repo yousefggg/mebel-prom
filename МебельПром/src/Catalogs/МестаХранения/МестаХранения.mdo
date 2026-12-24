@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="92baf438-1efd-4056-9fba-b5f78aa4913e">
+  <producedTypes>
+    <objectType typeId="24088667-27fc-4ec9-943a-3b56c93c70a4" valueTypeId="57121cae-8e0f-4763-bb45-41c0a3db4b0d"/>
+    <refType typeId="466af069-f432-4bdb-9493-8aff1652493b" valueTypeId="63769dd5-cc7d-46b7-9430-82682bd24257"/>
+    <selectionType typeId="6ba5af99-1868-41ab-87c9-34a766e62108" valueTypeId="c846fac4-707a-48a2-a533-cf046714316b"/>
+    <listType typeId="a8782301-a001-41a4-83e7-aed454bb2c79" valueTypeId="830c5f82-41a2-412c-ba6e-100d1d71f7de"/>
+    <managerType typeId="8eaf5fc0-e37d-48a0-8fed-b7cde4da28bc" valueTypeId="5a18d87d-5e87-4ed6-a99b-dc9c3ad0c42d"/>
+  </producedTypes>
+  <name>МестаХранения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Места хранения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.МестаХранения.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.МестаХранения.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <owners>Catalog.Склады</owners>
+  <codeLength>12</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <codeSeries>WithinOwnerSubordination</codeSeries>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="cd3009bb-3f46-4d31-82b5-5780ccf5e445">
+    <name>Зона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зона</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

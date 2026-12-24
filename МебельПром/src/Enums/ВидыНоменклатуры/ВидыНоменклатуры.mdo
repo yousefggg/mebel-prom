@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="706a65e8-dc6e-4f1a-bd28-c7180ad7901d">
+  <producedTypes>
+    <refType typeId="05ac1d55-5756-41b8-9814-9213e82e1a79" valueTypeId="d809947b-b5c7-48dc-9a19-d9b9571294ed"/>
+    <listType typeId="0caaf656-9c31-4c25-b954-3f7240164dff" valueTypeId="a7224365-4119-4df1-8381-400fc6813ada"/>
+    <managerType typeId="3a21ef33-eff5-4132-99af-26d34da68df5" valueTypeId="f0c922c8-eb0d-4bce-8e82-554f66622c3c"/>
+  </producedTypes>
+  <name>ВидыНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды номенклатуры</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="45192467-a9c4-46d3-8a0b-64abc8caf5e2">
+    <name>Материал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материал</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f47c2aec-90ee-48d9-999e-67f948983ae3">
+    <name>Комплектующее</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплектующее</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ddb2addd-ca95-4f11-a616-9b6408073059">
+    <name>Фурнитура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фурнитура</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="01709367-8ee7-466d-89d8-bbecf82cd559">
+    <name>Полуфабрикат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полуфабрикат</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fa3c17a1-a133-442c-8a78-f9bee624e0e1">
+    <name>Изделие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изделие</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="731b5ce2-78fd-4669-884b-b860d323e4d3">
+    <name>Отход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отход</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

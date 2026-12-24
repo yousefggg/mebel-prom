@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d11c2d4b-6733-4f2b-83e4-ea2c4344aae5">
+  <producedTypes>
+    <refType typeId="641906d5-e754-4e70-9bf3-a35f828ad14b" valueTypeId="ca03b791-2d88-40a5-bf1f-bbcca2970411"/>
+    <listType typeId="2fe00785-27fb-4df6-9d2e-0da622c245a4" valueTypeId="5199188f-8b52-4f64-aaab-6b59e58ef596"/>
+    <managerType typeId="21381e02-992c-4328-979e-4a2351c2eb0a" valueTypeId="66760659-c77b-446c-a26b-fda1ec5b4b98"/>
+  </producedTypes>
+  <name>СостоянияЗапаса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния запаса</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="348ea99e-204c-467f-8343-803e114ffc28">
+    <name>Карантин</name>
+    <synonym>
+      <key>ru</key>
+      <value>Карантин</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8402d8c4-7d29-473c-ad91-8e823b1c9f2e">
+    <name>Годен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Годен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b75f8ddc-8bcf-4069-b8d8-c03b36f08658">
+    <name>Заблокирован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заблокирован</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
